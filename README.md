@@ -1,19 +1,18 @@
 # SourceDesk
 
-Search documents on your computer and open the passages behind each result.
-Import PDFs, Markdown, or text files, then search for a topic or ask a question.
-Documents and saved research stay on your computer.
+Search PDFs, Markdown, and text files on your computer. Open a result to read
+the original passage in context, then export your notes with the sources attached.
+Keyword search works offline after setup. Ollama is optional.
 
-**Version 1.0.0 · Created by SamYKar · MIT license**
+**[Download SourceDesk 1.0.0 (ZIP)](https://github.com/SamYKarabacak/SourceDesk/releases/download/v1.0.0/SourceDesk-v1.0.0.zip)** · [SHA-256](https://github.com/SamYKarabacak/SourceDesk/releases/download/v1.0.0/SourceDesk-v1.0.0.sha256) · [Architecture](docs/ARCHITECTURE.md) · [Test results](docs/VERIFICATION.md)
 
 ## Start the application
 
-Install [Python 3.12 or newer](https://www.python.org/downloads/), then download
-and extract [SourceDesk-v1.0.0.zip](releases/SourceDesk-v1.0.0.zip).
-Extract the whole folder before starting; do not run files from inside the ZIP.
+Install [Python 3.12 or newer](https://www.python.org/downloads/) and extract
+the entire ZIP. Start the application from the extracted folder.
 
 On **Windows**, double-click **Start-SourceDesk.cmd**. On **macOS or Linux**, open
-a terminal in the extracted folder and run:
+a terminal in the extracted folder and run the following command.
 
 ```bash
 python3 run.py
@@ -35,9 +34,17 @@ Use `py -3` instead of `python` if that is how Python is installed on Windows.
 On Debian/Ubuntu, install the system's `python3-venv` package if Python reports
 that virtual environments are unavailable.
 
+## Try a search
+
+Choose **Try sample documents**, enter `How long are operational audit logs retained?`
+and select **Search**. Open the result from [the sample policy](examples/security-policy.md).
+It sets a 30-day limit. The [meeting notes](examples/meeting-notes.md) mention 90 days,
+but only as a proposal. You can check that distinction in the original passages
+without running a model.
+
 ## Use your workspace
 
-1. Choose **Add documents**, drop files into the library, or select **Try sample documents**.
+1. Choose **Add documents** or drag files into the library.
 2. Enter search terms or a question. **Search** finds passages; **Evidence** presents matching sources.
 3. Open a source card to read the highlighted passage in context or download the original file.
 4. Select a document in the sidebar to search only that document. Choose **All documents** to clear the scope.
@@ -159,3 +166,7 @@ the source, launchers, examples, tests, dependency pins, and documentation.
 
 See [architecture](docs/ARCHITECTURE.md), [contributing](docs/BUILD_FROM_SCRATCH.md),
 [verification](docs/VERIFICATION.md), and the [changelog](CHANGELOG.md).
+
+## Credits and license
+
+Created by **SamYKar**. SourceDesk is available under the [MIT license](LICENSE).
